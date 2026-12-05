@@ -9,7 +9,6 @@ BeautyStudio 是一个基于 Python 开发的人脸图像处理应用，结合�
 项目使用 Streamlit 构建交互式界面，支持图片上传、参数调节、效果预览及处理结果下载。
 
 ---
-
 ## ✨ Features
 
 ### 1. 基础美颜（Beauty Enhancement）
@@ -112,6 +111,14 @@ MakeupNet was evaluated on an independent test set of 100 images.
 
 The results demonstrate that MakeupNet can effectively identify major facial semantic regions and provide region localization for subsequent virtual makeup rendering.
 
+### Model Weights
+
+The trained MakeupNet checkpoint (`makeupnet.pth`) is not included
+in this repository due to its large file size.
+
+To use the virtual makeup module, users need to train the model
+using the provided training scripts and HELEN dataset, or obtain
+the pretrained checkpoint separately.
 ---
 
 ## 🗂️ Project Structure
