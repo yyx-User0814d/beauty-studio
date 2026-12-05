@@ -119,6 +119,29 @@ in this repository due to its large file size.
 To use the virtual makeup module, users need to train the model
 using the provided training scripts and HELEN dataset, or obtain
 the pretrained checkpoint separately.
+
+---
+## Dataset
+
+This project uses the HELEN face parsing dataset to train the
+MakeupNet semantic segmentation model.
+
+Due to dataset size and distribution considerations, the original
+HELEN dataset is not included in this repository.
+
+Users need to obtain the HELEN dataset from its original source
+and organize it according to the following directory structure:
+
+```text
+dataset/
+└── HELEN/
+    ├── train/
+    │   ├── xxx_image.jpg
+    │   └── xxx_label.png
+    └── test/
+        ├── xxx_image.jpg
+        └── xxx_label.png
+```
 ---
 
 ## 🗂️ Project Structure
@@ -142,7 +165,6 @@ BeautyStudio/
 |       └── mediapipe_baseline.py   # MediaPipe Face Mesh comparison
 │
 ├── models/
-│   ├── makeupnet.pth               # Trained model weights
 │   └── face_landmarker.task        # MediaPipe face landmark model
 │
 ├── dataset/
